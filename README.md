@@ -126,20 +126,23 @@ Content-Type: application/json
   "produtoId": 1,
   "quantidade": 3
 }
+```
 
 
+ 
 ## 🔮 Próximos passos
-
+ 
 Ideias de evolução do projeto:
-
+ 
 - [ ] Relacionar `Pedido` com `Cliente` e `Produto` por meio de associações JPA (`@ManyToOne`)
 - [ ] Adicionar validações nas entradas (Bean Validation)
 - [ ] Tratamento global de exceções com respostas HTTP adequadas (404, 400)
 - [ ] Endpoint de atualização (`PUT`) para os três recursos
-
+ 
 ---
-
+ 
 ## 👩‍💻 Autora
-
+ 
 **Ester Rhavana**
+ 
 
