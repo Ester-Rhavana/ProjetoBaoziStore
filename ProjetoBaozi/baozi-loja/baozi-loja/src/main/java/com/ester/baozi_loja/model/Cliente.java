@@ -10,6 +10,7 @@ import jakarta.persistence.Id;
 
 @Entity
 public class Cliente {
+		private String teste;
 	    @Id
 	    @GeneratedValue(strategy = GenerationType.IDENTITY)
 	    private Long id;
