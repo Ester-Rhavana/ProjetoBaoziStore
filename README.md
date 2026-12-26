@@ -1,22 +1,19 @@
-# 🥟 Baozi Loja - Projeto Acadêmico
 
-API REST para gerenciamento de uma loja de baozi, desenvolvida com **Java 21** e **Spring Boot**. O sistema permite cadastrar e gerenciar **clientes**, **produtos** e **pedidos**, com persistência em **MySQL**.
+ **Baozi Loja - Projeto Acadêmico API REST**
+ 
+API REST para gerenciamento de uma loja de baozi (*um tipo de pãozinho chinês*), desenvolvida com **Java 21** e **Spring Boot**. O sistema permite cadastrar e gerenciar **clientes**, **produtos** e **pedidos**, com persistência em **MySQL**.
 
----
-
-## 📋 Sobre o projeto
-
-O Baozi Loja é um projeto back-end que implementa as operações básicas (CRUD) de uma loja, 
+**SOBRE O PROJETO**
+A Baozi Loja é um projeto back-end que implementa as operações básicas (CRUD) de uma loja, 
 organizado em camadas (controller, service e repository). Ele foi construído para praticar o desenvolvimento de APIs REST com o ecossistema Spring.
 
-### Funcionalidades
-
+**FUNCIONALIDADES**
 - **Clientes:** cadastrar, listar, consultar por ID e excluir
 - **Produtos:** cadastrar, listar, consultar por ID e excluir
 - **Pedidos:** cadastrar, listar, consultar por ID e excluir
 
 
-## 🛠️ Tecnologias
+**TECNOLOGIAS**
 
 | Tecnologia | Uso |
 |---|---|
@@ -29,8 +26,7 @@ organizado em camadas (controller, service e repository). Ele foi construído pa
 
 ---
 
-## 🏗️ Arquitetura
-
+**ARQUITETURA**
 O projeto segue uma arquitetura em camadas:
 
 ```
@@ -47,9 +43,9 @@ ProjetoBaozi/baozi-loja/baozi-loja/
     └── model/         # Entidades JPA
 ```
 
-### Modelo de dados
+**MODELO DE DADOS**
 
-**Cliente**
+**Cliente**(tabela `cliente`)
 
 | Campo | Tipo | Observação |
 |---|---|---|
@@ -77,7 +73,7 @@ ProjetoBaozi/baozi-loja/baozi-loja/
 
 
 
-## 📡 Endpoints
+ **ENDPOINTS**
 
 Os três recursos têm o mesmo conjunto de operações:
 
@@ -87,8 +83,9 @@ Os três recursos têm o mesmo conjunto de operações:
 | `GET` | `/clientes`, `/produtos`, `/pedidos` | Lista todos os registros |
 | `GET` | `/clientes/{id}`, `/produtos/{id}`, `/pedidos/{id}` | Consulta um registro por ID |
 | `DELETE` | `/clientes/{id}`, `/produtos/{id}`, `/pedidos/{id}` | Exclui um registro |
+---
 
-### Exemplos de requisição
+**EXEMPLOS DE REQUISIÇÃO**
 
 **Cadastrar cliente**
 
@@ -129,8 +126,9 @@ Content-Type: application/json
 ```
 
 
+ ---
  
-## 🔮 Próximos passos
+ **🔮 Os  próximos passos...**
  
 Ideias de evolução do projeto:
  
@@ -141,7 +139,7 @@ Ideias de evolução do projeto:
  
 ---
  
-## 👩‍💻 Autora
+ **👩‍💻 Autora**
  
 **Ester Rhavana**
  
