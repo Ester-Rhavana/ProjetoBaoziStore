@@ -10,6 +10,7 @@ import org.springframework.web.bind.annotation.DeleteMapping;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.PathVariable;
 import org.springframework.web.bind.annotation.PostMapping;
+import org.springframework.web.bind.annotation.PutMapping;
 import org.springframework.web.bind.annotation.RequestBody;
 import com.ester.baozi_loja.model.Produto;
 
@@ -44,5 +45,15 @@ public class ProdutoController {
 	 @DeleteMapping("/{id}")
 	 public void excluir(@PathVariable Long id) {
 	     produtoService.excluir(id);
+	 }
+	 
+	 
+	 //ATUALIZAÇÃO
+	 @PutMapping("/{id}")
+	 public Produto atualizar(@PathVariable Long id, @RequestBody Produto produto) {
+
+	     produto.setId(id);
+
+	     return produtoService.salvar(produto);
 	 }
 }
